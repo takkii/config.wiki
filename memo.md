@@ -14,7 +14,7 @@
 # Folder_Load: '~/config/dict/'
 # File_Load: '~/config/dict/ruby_dict.csv'
 
-# Default, use real.
+# Default, use vim-plug in real.
 Folder_Load: '~/.neovim/plugged/config/dict/'
 File_Load: '~/.neovim/plugged/config/dict/ruby_dict.csv'
 
