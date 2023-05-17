@@ -1,1 +1,1 @@
-#### Copyright © 2021-2022 Takayuki, Kamiyama.
+#### Copyright © 2021 ~ 2023 Takayuki, Kamiyama.
