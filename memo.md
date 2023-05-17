@@ -9,8 +9,14 @@
 
 ```markdown
 # CSV Configuration Load PATH.
-Folder_Load: '~/config/dict/'
-File_Load: '~/config/dict/ruby_dict.csv'
+
+# Custom, use go_straight.
+# Folder_Load: '~/config/dict/'
+# File_Load: '~/config/dict/ruby_dict.csv'
+
+# Default, use real.
+Folder_Load: '~/.neovim/plugged/config/dict/'
+File_Load: '~/.neovim/plugged/config/dict/ruby_dict.csv'
 
 # Use Private repo Phantom, Custom Folder/File PATH.
 # Except_Folder_load: '~/phantom'
