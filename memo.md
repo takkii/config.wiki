@@ -10,7 +10,7 @@
 ```markdown
 # CSV Configuration Load PATH.
 
-# Custom, use go_straight.
+# Custom, $HOME/config path to go_straight.
 # Folder_Load: '~/config/dict/'
 # File_Load: '~/config/dict/ruby_dict.csv'
 
