@@ -5,7 +5,7 @@
 ・ load.ymlに辞書の場所を指定します
 ```
 
-### load.yml
+#### 辞書を読み込むための設定 (load.yml)
 
 ```markdown
 # CSV Configuration Load PATH.
