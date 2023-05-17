@@ -1,4 +1,4 @@
-#### まっすぐの辞書探し
+#### まっすぐと現実の辞書探し
 
 ```markdown
 # 辞書探し
@@ -8,16 +8,25 @@
 ### load.yml
 
 ```markdown
-# configuration
+# CSV Configuration Load PATH.
+Folder_Load: '~/config/dict/'
+File_Load: '~/config/dict/ruby_dict.csv'
 
-Folder_Load_Path: "~/config/dict/"
-File_Load_Path: "~/config/dict/ruby_dict.csv"
+# Use Private repo Phantom, Custom Folder/File PATH.
+# Except_Folder_load: '~/phantom'
+# Except_File_load: '~/phantom/phantom_error.log'
 
-# Custom Settings
-# Folder_Load_Path: "Custom Dictionary Path Setting"
-# File_Load_Path: "Custom Dictionary Path Setting"
+# Use Public repo Real, Please Make Folder.
+Except_Folder_load: '~/real_log'
+Except_File_load: '~/real_log/real_error.log'
 
-# load.yml
-# Folder_Load_Path: "~/ruby-dictionary3/autoload/source/"
-# File_Load_Path: "~/ruby-dictionary3/autoload/source/ruby_method_deoplete"
+## Custom Settings
+# Folder_Load: 'Custom Dictionary Path Setting'
+# File_Load: 'Custom Dictionary Path Setting'
+
+## Use ruby-dictionary3 Custom Folder/File PATH.
+# Folder_Load: '~/ruby-dictionary3/autoload/source/'
+# File_Load: '~/ruby-dictionary3/autoload/source/ruby_method_deoplete'
 ```
+
+更新 : 2023/05/17
