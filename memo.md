@@ -1,32 +1,11 @@
-#### 現実の辞書探し
+### config
 
-※ まっすぐと辞書のPATHが違います。
+- Specify the location of the dictionary in load.yml
 
-```markdown
-# 辞書探し
-・ load.ymlに辞書の場所を指定します
-```
-
-#### 辞書を読み込むための設定 (load.yml)
+#### load.yml
 
 ```markdown
 # CSV Configuration Load PATH.
-
-# Use go_straight and phantom.
-Home_Folder: '~/config/dict/'
-Home_File: '~/config/dict/ruby_dict.csv'
-
-# Use vim-plug to real.
-Folder_Load: '~/.neovim/plugged/config/dict/'
-File_Load: '~/.neovim/plugged/config/dict/ruby_dict.csv'
-
-# Use Private repo Phantom, Custom Folder/File PATH.
-Pri_Except_Folder: '~/phantom'
-Pri_Except_File: '~/phantom/phantom_error.log'
-
-# Use Public repo Real, Please Make Folder.
-Except_Folder_load: '~/real_log/'
-Except_File_load: '~/real_log/real_error.log'
 
 ## Custom Settings
 # Folder_Load: 'Custom Dictionary Path Setting'
@@ -37,4 +16,4 @@ Except_File_load: '~/real_log/real_error.log'
 # File_Load: '~/ruby-dictionary3/autoload/source/ruby_method_deoplete'
 ```
 
-更新 : 2023/05/18
+Updated_logs : 2024/03/03
